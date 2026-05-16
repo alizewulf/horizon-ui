@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-dark-gray: #1B2559;
+  --color-gray-secondary: #E9E3FF;
+  --color-blue-primary: #4318FF;
+  --color-dark-blue-secondary: #68769F;
+}
+
+.jakarta {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.card-container {
+  @apply flex flex-col items-center gap-3;
+  h3 {
+    @apply text-dark-gray text-2xl font-bold leading-8;
+  }
+  p {
+    @apply text-base leading-8 text-dark-blue-secondary text-center
+  }
+}
+
+[role="footer-img-container"] {
+  img {
+    @apply cursor-pointer
+  }
+}
